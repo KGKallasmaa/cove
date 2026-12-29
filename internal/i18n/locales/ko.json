@@ -1714,6 +1714,8 @@
   "bots.conn.deepwiki.desc": "공개 GitHub 저장소에 대해 질문하기",
   "bots.conn.tavily.name": "Tavily",
   "bots.conn.tavily.desc": "웹 검색 및 페이지 본문 추출",
+  "bots.conn.keenable.name": "Keenable",
+  "bots.conn.keenable.desc": "Search the web and read pages",
   "bots.conn.microsoft-learn.name": "Microsoft Learn",
   "bots.conn.microsoft-learn.desc": "Microsoft 공식 문서 및 코드 예제 검색",
   "bots.conn.figma.name": "Figma",

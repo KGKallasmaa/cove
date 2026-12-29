@@ -47,6 +47,7 @@ const (
 	ConnectorContext7   ConnectorKind = "context7"
 	ConnectorDeepWiki   ConnectorKind = "deepwiki"
 	ConnectorTavily     ConnectorKind = "tavily"
+	ConnectorKeenable   ConnectorKind = "keenable"
 	ConnectorLearn      ConnectorKind = "microsoft-learn"
 	ConnectorFigma      ConnectorKind = "figma"
 	ConnectorPlaywright ConnectorKind = "playwright"
@@ -2324,6 +2325,13 @@ func ConnectorCatalog() []ConnectorMeta {
 			Desc: "Search the web and extract page content", Transport: "HTTPS MCP · OAuth",
 			DefaultMCPURL: "https://mcp.tavily.com/mcp/", AuthMode: ConnectorAuthOAuth,
 			SetupURL: "https://docs.tavily.com/documentation/mcp", NativeLive: true,
+		},
+		{
+			Kind: ConnectorKeenable, Category: "research", Group: "tools", Name: "Keenable",
+			Desc: "Search the web and read pages", Transport: "HTTPS MCP (X-API-Key)",
+			DefaultMCPURL: "https://api.keenable.ai/mcp", AuthMode: ConnectorAuthToken,
+			AuthHeader: "X-API-Key",
+			SetupURL:   "https://docs.keenable.ai/mcp-server", NativeLive: true,
 		},
 		{
 			Kind: ConnectorLearn, Category: "research", Group: "dev", Name: "Microsoft Learn",

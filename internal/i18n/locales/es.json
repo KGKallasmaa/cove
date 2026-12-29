@@ -1714,6 +1714,8 @@
   "bots.conn.deepwiki.desc": "Consultar repositorios públicos de GitHub",
   "bots.conn.tavily.name": "Tavily",
   "bots.conn.tavily.desc": "Buscar en la web y extraer contenido de páginas",
+  "bots.conn.keenable.name": "Keenable",
+  "bots.conn.keenable.desc": "Search the web and read pages",
   "bots.conn.microsoft-learn.name": "Microsoft Learn",
   "bots.conn.microsoft-learn.desc": "Buscar documentación y ejemplos de código de Microsoft",
   "bots.conn.figma.name": "Figma",

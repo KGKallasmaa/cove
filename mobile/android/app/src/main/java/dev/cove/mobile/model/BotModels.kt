@@ -133,6 +133,7 @@ data class BotConnector(
             "context7" -> "Context7"
             "deepwiki" -> "DeepWiki"
             "tavily" -> "Tavily"
+            "keenable" -> "Keenable"
             "microsoft-learn" -> "Microsoft Learn"
             "figma" -> "Figma"
             "playwright" -> "Playwright"

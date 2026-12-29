@@ -296,6 +296,7 @@ var botAppIcons = map[bots.ConnectorKind]botAppTileSpec{
 	bots.ConnectorDeepWiki:   {svg: loadConnectorSVG("mcp"), tileBg: s.Hex("#18181B"), insetRatio: 0.19},
 	bots.ConnectorLearn:      {svg: loadConnectorSVG("microsoft"), tileBg: s.Hex("#FFFFFF"), insetRatio: 0.19},
 	bots.ConnectorTavily:     {svg: loadConnectorSVG("tavily"), tileBg: s.Hex("#FFFFFF"), insetRatio: 0.15},
+	bots.ConnectorKeenable:   {svg: loadConnectorSVG("mcp"), tileBg: s.Hex("#18181B"), insetRatio: 0.19},
 	bots.ConnectorFigma:      {svg: loadConnectorSVG("figma"), tileBg: s.Hex("#FFFFFF"), insetRatio: 0.15},
 	bots.ConnectorPlaywright: {svg: loadConnectorSVG("playwright"), tileBg: s.Hex("#FFFFFF"), insetRatio: 0.1},
 	bots.ConnectorFeishuDocs: {svg: loadConnectorSVG("feishu"), tileBg: s.Hex("#FFFFFF"), insetRatio: 0.15},

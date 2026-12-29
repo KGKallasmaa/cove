@@ -1714,6 +1714,8 @@
   "bots.conn.deepwiki.desc": "查詢公開 GitHub 儲存庫的架構與實作",
   "bots.conn.tavily.name": "Tavily",
   "bots.conn.tavily.desc": "搜尋網路並擷取網頁內容",
+  "bots.conn.keenable.name": "Keenable",
+  "bots.conn.keenable.desc": "Search the web and read pages",
   "bots.conn.microsoft-learn.name": "Microsoft Learn",
   "bots.conn.microsoft-learn.desc": "查詢 Microsoft 官方文件和程式碼範例",
   "bots.conn.figma.name": "Figma",

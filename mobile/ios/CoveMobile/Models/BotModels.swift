@@ -344,6 +344,7 @@ public struct BotConnector: Identifiable, Hashable, Codable, Sendable {
         case "context7": "Context7"
         case "deepwiki": "DeepWiki"
         case "tavily": "Tavily"
+        case "keenable": "Keenable"
         case "microsoft-learn": "Microsoft Learn"
         case "figma": "Figma"
         case "playwright": "Playwright"
